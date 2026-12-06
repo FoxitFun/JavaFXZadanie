@@ -1,4 +1,4 @@
-package org.openjfx.calculator;
+package org.openjfx.sprawdzian;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
@@ -7,11 +7,11 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-public class CalculatorApplication extends Application {
+public class MainApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(
-                CalculatorApplication.class.getResource("calculator-view.fxml")
+                MainApplication.class.getResource("main-view.fxml")
         );
 
         // Rozmiar okna: szerokość 560, wysokość 440

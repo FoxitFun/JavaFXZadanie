@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.openjfx</groupId>
-    <artifactId>calculator</artifactId>
+    <artifactId>sprawdzian</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>calculator</name>
+    <name>sprawdzian</name>
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -60,7 +60,7 @@
                         <!-- Default configuration for running with: mvn clean javafx:run -->
                         <id>default-cli</id>
                         <configuration>
-                            <mainClass>org.openjfx.calculator/org.openjfx.calculator.CalculatorApplication</mainClass>
+                            <mainClass>org.openjfx.sprawdzian/org.openjfx.sprawdzian.MainApplication</mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>
                             <jlinkImageName>app</jlinkImageName>

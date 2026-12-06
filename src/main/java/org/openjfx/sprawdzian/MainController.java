@@ -1,4 +1,4 @@
-package org.openjfx.calculator;
+package org.openjfx.sprawdzian;
 
 import javafx.fxml.FXML;
 import javafx.fxml.FXMLLoader;
@@ -12,7 +12,7 @@ import javafx.scene.paint.Color;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 
-public class CalculatorController {
+public class MainController {
 
     private static final String LIGHT_BG = "#FFFFFF";
     private static final String DARK_BG = "#1E1E1E";
@@ -57,7 +57,7 @@ public class CalculatorController {
         if (tableView == null) {
             try {
                 tableView = FXMLLoader.load(
-                        CalculatorController.class.getResource("table-view.fxml")
+                        MainController.class.getResource("tabela-view.fxml")
                 );
             } catch (IOException e) {
                 throw new UncheckedIOException(e);

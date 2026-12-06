@@ -10,7 +10,7 @@
 <?import javafx.scene.layout.VBox?>
 
 <VBox spacing="10" xmlns="http://javafx.com/javafx/27" xmlns:fx="http://javafx.com/fxml/1"
-      fx:controller="org.openjfx.calculator.TableController">
+      fx:controller="org.openjfx.sprawdzian.TabelaController">
     <padding>
         <Insets top="12" right="12" bottom="12" left="12"/>
     </padding>

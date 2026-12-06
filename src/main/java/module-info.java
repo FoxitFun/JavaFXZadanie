@@ -1,8 +1,8 @@
-module org.openjfx.calculator {
+module org.openjfx.sprawdzian {
     requires javafx.controls;
     requires javafx.fxml;
 
 
-    opens org.openjfx.calculator to javafx.fxml;
-    exports org.openjfx.calculator;
+    opens org.openjfx.sprawdzian to javafx.fxml;
+    exports org.openjfx.sprawdzian;
 }

@@ -1,4 +1,4 @@
-package org.openjfx.calculator;
+package org.openjfx.sprawdzian;
 
 import javafx.beans.property.ReadOnlyObjectWrapper;
 import javafx.beans.property.ReadOnlyStringWrapper;
@@ -10,7 +10,7 @@ import javafx.scene.control.TextField;
 
 import java.util.Locale;
 
-public class TableController {
+public class TabelaController {
 
     @FXML
     private TableView<Wskaznik> table;
