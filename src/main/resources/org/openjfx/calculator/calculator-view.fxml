@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="root" prefWidth="560" prefHeight="440" style="-fx-background-color: #FFFFFF;"
+            xmlns="http://javafx.com/javafx/27" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.openjfx.calculator.CalculatorController">
+
+    <!-- 4. Pasek menu u góry okna -->
+    <top>
+        <MenuBar>
+            <Menu text="Moduł">
+                <MenuItem text="Licznik kliknięć" onAction="#onShowCounter"/>
+                <MenuItem text="Tabela" onAction="#onShowTable"/>
+            </Menu>
+        </MenuBar>
+    </top>
+
+    <!-- 2. i 3. Początkowy widok środkowy: imię, licznik kliknięć, zmiana tła -->
+    <center>
+        <VBox fx:id="counterView" alignment="CENTER" spacing="16">
+            <padding>
+                <Insets top="16" right="16" bottom="16" left="16"/>
+            </padding>
+            <Label fx:id="nameLabel" text="Mateusz Król" style="-fx-font-size: 22px;"/>
+            <HBox alignment="CENTER" spacing="12">
+                <Button fx:id="clickButton" text="Kliknij mnie" onAction="#onClickButton"/>
+                <Button text="Zmień tło" onAction="#onChangeBackground"/>
+            </HBox>
+        </VBox>
+    </center>
+</BorderPane>
